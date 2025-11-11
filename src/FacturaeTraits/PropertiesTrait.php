@@ -785,6 +785,7 @@ trait PropertiesTrait {
   public function getTotals() {
     // Define starting values
     $totals = array(
+      "items" => array(),
       "taxesOutputs" => array(),
       "taxesWithheld" => array(),
       "generalDiscounts" => array(),
@@ -807,6 +808,7 @@ trait PropertiesTrait {
       $totals['grossAmount'] += $item['grossAmount'];
       $items[] = $item;
     }
+    $totals['items'] = $items;
 
     // Get general discounts and charges
     foreach (['discounts', 'charges'] as $groupTag) {
