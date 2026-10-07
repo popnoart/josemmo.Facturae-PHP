@@ -107,26 +107,6 @@ trait PropertiesTrait {
 
 
   /**
-   * Get language
-   * @return string Invoice language (ISO 639-1)
-   */
-  public function getLanguage() {
-    return $this->language;
-  }
-
-
-  /**
-   * Set language
-   * @param  string   $language Invoice language (ISO 639-1)
-   * @return Facturae            Invoice instance
-   */
-  public function setLanguage($language) {
-    $this->language = $language;
-    return $this;
-  }
-
-
-  /**
    * Set third party
    * @param  FacturaeParty $thirdParty Third party information
    * @return Facturae                  Invoice instance
